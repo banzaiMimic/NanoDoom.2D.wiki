@@ -1,9 +1,12 @@
 Welcome to the NanoDoom.2D wiki!
 
 ## workflow
-super basic here -> if there is no design or discussion around an item (like an 'object break sfx' for example) : 
-- if you create the sfx before a design is made -> we will create the design around what you make.
-- if i create the design before the sfx is made -> you will have images or animations to reference.
+
+### Art & Audio
+super basic here -> if there is no design or discussion around an item 
+(like an `object break sfx` or `hero melee attack animation` for example) : 
+- if you create the sfx/art before a design is made -> we will create the design/code around what you make.
+- if there is a design before the sfx/art is created -> you will have images or animations to reference.
 - apply this to everything in this project! (:
 
 ## useful links
