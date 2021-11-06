@@ -11,3 +11,6 @@ super basic here -> if there is no design or discussion around an item (like an 
 ### project-board
 - [codecks.io](https://banzai-mimic.codecks.io/decks)
 - [milestones](https://banzai-mimic.codecks.io/milestones/9)
+
+### itch.io page
+- [nanodoom](https://banzai-mimic.itch.io/nanodoom)
