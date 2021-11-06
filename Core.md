@@ -16,4 +16,4 @@ super basic here -> if there is no design or discussion around an item <br />
 - [milestones](https://banzai-mimic.codecks.io/milestones/9)
 
 ### itch.io page
-- [nanodoom](https://banzai-mimic.itch.io/nanodoom)
+- [NanoDoom.2D](https://banzai-mimic.itch.io/nanodoom)
