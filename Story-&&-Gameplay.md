@@ -1,3 +1,4 @@
+### story
 space bunnies took our hero prisoner -> forced him to eat marshmallows in darkness... -> he was fed to the point of bursting -> 
 his chains popped off after 1 too many marshmallows and now his will to survive and escape is fueling his soul.
 
